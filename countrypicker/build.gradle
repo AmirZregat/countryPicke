@@ -56,6 +56,18 @@ afterEvaluate {
                 groupId = 'com.github.AmirZregat'
                 artifactId = 'compose-country-picker'
                 version = '1.0.0'
+
+                pom {
+                    name = 'Compose Country Picker'
+                    description = 'A Jetpack Compose country picker with flags and dial codes.'
+                    url = 'https://github.com/AmirZregat/compose-country-picker'
+                    licenses {
+                        license {
+                            name = 'MIT License'
+                            url = 'https://opensource.org/licenses/MIT'
+                        }
+                    }
+                }
             }
         }
     }

@@ -81,3 +81,7 @@ val matches = CountryCatalogue.search("+962")
 - minSdk 24
 - Jetpack Compose (BOM 2024.06.00, Material 3)
 - Kotlin 1.9+
+
+## License
+
+[MIT](LICENSE) © 2026 Amir Zregat
