@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ccp_select_country">Select country</string>
+    <string name="ccp_search_for_country">Search for country</string>
+    <string name="ccp_done">Done</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ccp_select_country">تحديد البلد</string>
+    <string name="ccp_search_for_country">البحث عن البلد</string>
+    <string name="ccp_done">تم</string>
+</resources>
