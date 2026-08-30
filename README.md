@@ -27,7 +27,7 @@ dependencyResolutionManagement {
 Add the dependency:
 
 ```groovy
-implementation 'com.github.AmirZregat:compose-country-picker:v1.0.0'
+implementation 'com.github.AmirZregat:countryPicker:v1.0.0'
 ```
 
 ## Usage

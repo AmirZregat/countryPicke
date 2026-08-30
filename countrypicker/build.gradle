@@ -54,13 +54,13 @@ afterEvaluate {
             release(MavenPublication) {
                 from components.release
                 groupId = 'com.github.AmirZregat'
-                artifactId = 'compose-country-picker'
+                artifactId = 'countryPicker'
                 version = '1.0.0'
 
                 pom {
                     name = 'Compose Country Picker'
                     description = 'A Jetpack Compose country picker with flags and dial codes.'
-                    url = 'https://github.com/AmirZregat/compose-country-picker'
+                    url = 'https://github.com/AmirZregat/countryPicker'
                     licenses {
                         license {
                             name = 'MIT License'

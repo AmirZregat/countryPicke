@@ -1,4 +1,4 @@
-# Publishing compose-country-picker to GitHub + JitPack
+# Publishing countryPicker to GitHub + JitPack
 
 One-time setup to get the library on GitHub and consumable from any project via JitPack.
 
@@ -15,12 +15,12 @@ git commit -m "Initial release: Compose country picker"
 
 ## 2. Create the GitHub repo and push
 
-Create a new repository named **`compose-country-picker`** under the **AmirZregat** account
+Create a new repository named **`countryPicker`** under the **AmirZregat** account
 (github.com → New repository — leave it empty: no README, no license, since the project
 already has them). Then:
 
 ```bash
-git remote add origin https://github.com/AmirZregat/compose-country-picker.git
+git remote add origin https://github.com/AmirZregat/countryPicker.git
 git push -u origin main
 ```
 
@@ -39,7 +39,7 @@ git push origin v1.0.0
 ## 4. Trigger the first JitPack build
 
 1. Go to **https://jitpack.io**
-2. Paste `AmirZregat/compose-country-picker` and click **Look up**
+2. Paste `AmirZregat/countryPicker` and click **Look up**
 3. Click **Get it** next to the `v1.0.0` tag
 
 The first build takes a few minutes (`jitpack.yml` pins it to JDK 17). A green "Get it" badge
@@ -62,13 +62,13 @@ dependencyResolutionManagement {
 Add the dependency in the app module's `build.gradle`:
 
 ```groovy
-implementation 'com.github.AmirZregat:compose-country-picker:v1.0.0'
+implementation 'com.github.AmirZregat:countryPicker:v1.0.0'
 ```
 
 ## Testing locally without GitHub
 
 The library is already published to your local Maven repository
-(`~/.m2/repository/com/github/AmirZregat/compose-country-picker/1.0.0/`). To try it from
+(`~/.m2/repository/com/github/AmirZregat/countryPicker/1.0.0/`). To try it from
 another project right now, add `mavenLocal()` to that project's repositories:
 
 ```groovy
@@ -82,7 +82,7 @@ dependencyResolutionManagement {
 ```
 
 and use the same dependency line as above (version `1.0.0`, no `v` prefix needed for the
-local copy — use exactly `com.github.AmirZregat:compose-country-picker:1.0.0`).
+local copy — use exactly `com.github.AmirZregat:countryPicker:1.0.0`).
 
 To re-publish locally after a change:
 
