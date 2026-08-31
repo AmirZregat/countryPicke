@@ -11,9 +11,9 @@ English + Arabic display names.
 - Pure, unit-tested catalogue — pass your own `List<Country>` to restrict or reorder it
 
 <p align="center">
-  <img src="docs/screenshot-browse.png" width="42%" alt="Browsing the full country list with Algeria selected" />
+  <img src="https://raw.githubusercontent.com/AmirZregat/countryPicker/main/docs/screenshot-browse.png" width="42%" alt="Browsing the full country list with Algeria selected" />
   &nbsp;&nbsp;
-  <img src="docs/screenshot-search.png" width="42%" alt="Searching for &quot;jor&quot; and selecting Jordan" />
+  <img src="https://raw.githubusercontent.com/AmirZregat/countryPicker/main/docs/screenshot-search.png" width="42%" alt="Searching for &quot;jor&quot; and selecting Jordan" />
 </p>
 
 <p align="center"><em>Shown inside a bottom-sheet-style <code>Surface</code>; the picker itself is just a composable.</em></p>
