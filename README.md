@@ -5,7 +5,7 @@ single selection, and a confirm button. Ships **193 countries** with bundled fla
 English + Arabic display names.
 
 - Layout-agnostic — drop it in a `ModalBottomSheet`, a dialog, or a plain screen
-- Themes itself from the host's `MaterialTheme` by default; every colour overridable
+- Themes itself from the host's `MaterialTheme` by default; every color overridable
 - Search matches the English name, the Arabic name, and the dial code
 - All resources prefixed `ccp_` so nothing collides with your app
 - Pure, unit-tested catalogue — pass your own `List<Country>` to restrict or reorder it
